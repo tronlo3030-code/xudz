@@ -1,0 +1,5 @@
+local a=game:GetService("Players")
+local b=a.LocalPlayer
+local function c()
+    return b.Character or b.CharacterAdded:Wait()
+end
